@@ -1,0 +1,116 @@
+/*style sheet for l-brown64*/
+/*Comment
+nav ul {
+	list-style-type: none;
+	font-size: 18px;
+	margin: 0;
+	padding: 0;
+}
+
+nav ul li {
+	display: inline-block;
+	position: relative;
+}
+
+nav ul li ul.flyout{
+	display: none;
+	position: absolute;
+	top: 100%;
+	left: 0;
+}
+
+nav ul li:hover ul.flyout{
+	display: block;
+} 
+Comment */
+/* Here is the new flex stuff */
+
+/*Main horizontal menu */
+.menu {
+	display: flex;
+	justify-content: center;
+	align-items: stretch;
+	color: black;
+	background-color: white;
+	max-width: 600;
+	margin: auto;
+}
+/* main menu links and buttons*/
+.menu a,
+.menu button {
+	display: block;
+	padding: 14px 12px;
+	color: black;
+	text-decoration: none;
+	font: inherit;
+	background: none;
+	border: none;
+	cursor: pointer;
+}
+
+/* Dropdown parent */
+.dropdown {
+	position-relative;
+}
+
+/* hide submenu initially*/
+.submenu {
+	display: none;
+	position: absolute;
+	top: 100%;
+	left: 0;
+	min-width: 150px;
+	background-color: white;
+		z-index: 100;
+}
+/* display submenu */
+.dropdown:hover .submenu,
+.dropdown:focus-within .submenu {
+	display: flex;
+	flex-direction: column;
+}
+
+/* highlight selected item */
+.menu a:hover,
+.menu button:hover {
+	background-color: white;
+}
+
+img {
+	max-width: 100%
+height: auto
+}
+body {
+	font-family: Arial, sans-serif;
+	font-size: 18px;
+	color: black;
+	line-height: 1.5;
+	max-width: 600px;
+	margin: auto;
+	padding: 15px;
+	width: 95%;
+}
+.pictures {
+	width: 95%;
+	max-width: 600px;
+	margin: 0 auto:
+	text-align: center;
+}
+.pictures img {
+	display: block;
+	width: 300px;
+	max-width: 600px;
+	height: auto;
+	margin-left: 150px;
+}
+.navbar {
+	display: inline-flex;
+	border-bottom: 1px;
+	width: 600px;
+	height: 125px;
+	justify-content:
+	space-evenly;
+}
+
+	
+
